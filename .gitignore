@@ -1,0 +1,6 @@
+# data files
+*.npy
+*.mat
+*.jpg
+*.png
+*.txt
